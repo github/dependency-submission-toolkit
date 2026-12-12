@@ -11,7 +11,7 @@
     "type-check": "tsc"
   },
   "dependencies": {
-    "@actions/exec": "^1.1.1",
+    "@actions/exec": "^3.0.0",
     "@github/dependency-submission-toolkit": "file:../",
     "packageurl-js": "^2.0.1"
   },
